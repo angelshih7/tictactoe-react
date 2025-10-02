@@ -17,3 +17,4 @@ A small web app for playing Tic-Tac-Toe against an AI (Easy / Medium / Hard) or 
 - Clear separation of concerns: UI in `App.tsx`; deterministic engine in `src/game.ts`.
 
 ## Project Structure
+
