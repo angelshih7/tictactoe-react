@@ -17,10 +17,10 @@ A small web app for playing Tic-Tac-Toe against an AI (Easy / Medium / Hard) or 
 - Clear separation of concerns: UI in `App.tsx`; deterministic engine in `src/game.ts`.
 
 ## Project Structure
+```
 tictactoe-react/
 ├─ public/
-│  ├─ vite.svg
-for README / link previews
+│  └─ vite.svg               # for README / link previews
 ├─ src/
 │  ├─ App.tsx                # UI: mode toggle, names, board, banner, confetti trigger
 │  ├─ app.css                # Styling, dark mode, animations, win highlights
@@ -32,4 +32,5 @@ for README / link previews
 ├─ tsconfig.app.json
 ├─ vite.config.ts
 └─ README.md
+```
 
